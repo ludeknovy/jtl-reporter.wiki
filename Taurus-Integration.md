@@ -1,0 +1,1 @@
+Jtl Reporter can be easily integrated with Taurus. To do it we are going to use shell exec module and custom python upload script. Here is an example of test yaml configuration:
